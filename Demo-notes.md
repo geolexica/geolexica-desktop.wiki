@@ -6,7 +6,7 @@ Things you can try:
 * Search queries & viewing concepts can be tried in different languages
 * Editing & committing terms with the Done button, viewing uncommitted changes works like in the updated ITU OB Editor version.
     * When concept window shows red asterisk in top right, it means changes are being saved to filesystem (plus some an extra timeout). Green checkmark means no uncommitted changes.
-* Entry status can be selected
+* Entry status can be selected, comments/notes added (but not removed)
 
 
 Troubleshooting:
@@ -25,7 +25,7 @@ Quirks & unsupported:
 * Pressing Enter on keyboard does not work in password prompt, need to click commit :(
 * Reviews are read-only :(
 * Some terms in the database happen to have localized values in entry_status field. App will show any existing value, but menu will only allow selecting English words valid, retired, superseded as entry status value.
-* Notes and examples are not shown yet, only comments
+* Examples are not shown yet, only comments and notes
 * YAML dump creates diffs, since dumping behavior is different than tc211-termbase. Even if no changes were made, there may be a diff & uncommitted changes present if YAML was dumped for whatever reason.
 
 
