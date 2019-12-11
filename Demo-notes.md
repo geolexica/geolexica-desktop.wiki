@@ -1,12 +1,10 @@
-Geolexica Desktop demo notes
-
 There would be more of a dance required to ensure smooth functionality.
 
 
 Things you can try:
 
 * Search queries & viewing concepts can be tried in different languages
-* Editing & committing terms with the Done button (WIP: problematic now, fails with error), viewing uncommitted changes works like in the updated ITU OB Editor version.
+* Editing & committing terms with the Done button, viewing uncommitted changes works like in the updated ITU OB Editor version.
     * When concept window shows red asterisk in top right, it means changes are being saved to filesystem (plus some an extra timeout). Green checkmark means no uncommitted changes.
 * Entry status can be selected
 
